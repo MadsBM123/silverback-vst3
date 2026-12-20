@@ -25,6 +25,8 @@ juce_add_plugin(Overdub
     COPY_PLUGIN_AFTER_BUILD FALSE
     VST3_CATEGORIES Fx Modulation)
 
+juce_add_binary_data(OverdubAssets SOURCES assets/background.jpg assets/cap.png)
+
 target_sources(Overdub PRIVATE
     source/PluginProcessor.cpp
     source/PluginEditor.cpp)
@@ -38,6 +40,7 @@ target_compile_definitions(Overdub PUBLIC
 target_link_libraries(Overdub
     PRIVATE
         juce::juce_audio_utils
+        OverdubAssets
     PUBLIC
         juce::juce_recommended_config_flags
         juce::juce_recommended_lto_flags
