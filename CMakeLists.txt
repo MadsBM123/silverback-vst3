@@ -25,6 +25,8 @@ juce_add_plugin(Silverback
     COPY_PLUGIN_AFTER_BUILD FALSE
     VST3_CATEGORIES Fx Distortion)
 
+juce_add_binary_data(SilverbackAssets SOURCES assets/background.jpg assets/cap.png)
+
 target_sources(Silverback PRIVATE
     source/PluginProcessor.cpp
     source/PluginEditor.cpp)
@@ -39,6 +41,7 @@ target_link_libraries(Silverback
     PRIVATE
         juce::juce_audio_utils
         juce::juce_dsp
+        SilverbackAssets
     PUBLIC
         juce::juce_recommended_config_flags
         juce::juce_recommended_lto_flags
