@@ -25,17 +25,30 @@ jobs:
           cmake --build build --config Release --target Silverback_VST3 2>&1 | Tee-Object -FilePath build.log
           if ($LASTEXITCODE -ne 0) { exit 1 }
 
-      - name: Zip plugin
+      - name: Configure Overdub
+        shell: pwsh
+        run: |
+          cmake -S overdub -B build-overdub -A x64 2>&1 | Tee-Object -FilePath configure-overdub.log
+          if ($LASTEXITCODE -ne 0) { exit 1 }
+
+      - name: Build Overdub VST3
+        shell: pwsh
+        run: |
+          cmake --build build-overdub --config Release --target Overdub_VST3 2>&1 | Tee-Object -FilePath build-overdub.log
+          if ($LASTEXITCODE -ne 0) { exit 1 }
+
+      - name: Zip plugins
         shell: pwsh
         run: |
           New-Item -ItemType Directory -Force dist | Out-Null
           Compress-Archive -Path build/Silverback_artefacts/Release/VST3/Silverback.vst3 -DestinationPath dist/Silverback-VST3-win64.zip -Force
+          Compress-Archive -Path build-overdub/Overdub_artefacts/Release/VST3/Overdub.vst3 -DestinationPath dist/Overdub-VST3-win64.zip -Force
 
       - name: Upload plugin artifact
         uses: actions/upload-artifact@v4
         with:
-          name: Silverback-VST3-Windows
-          path: dist/Silverback-VST3-win64.zip
+          name: HomeBrew-VST3-Windows
+          path: dist/*.zip
 
       - name: Publish release
         if: always()
@@ -45,5 +58,5 @@ jobs:
         run: |
           TAG="build-${{ github.run_number }}"
           FILES=""
-          for f in dist/Silverback-VST3-win64.zip configure.log build.log; do [ -f "$f" ] && FILES="$FILES $f"; done
+          for f in dist/Silverback-VST3-win64.zip dist/Overdub-VST3-win64.zip configure.log build.log configure-overdub.log build-overdub.log; do [ -f "$f" ] && FILES="$FILES $f"; done
           gh release create "$TAG" $FILES --title "Windows build $TAG (${{ job.status }})" --notes "Job status: ${{ job.status }}"
