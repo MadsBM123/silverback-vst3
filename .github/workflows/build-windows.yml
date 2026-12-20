@@ -37,20 +37,13 @@ jobs:
           name: Silverback-VST3-Windows
           path: dist/Silverback-VST3-win64.zip
 
-      # Publish the result (or the logs, if the build failed) to a separate branch for easy download.
-      - name: Publish result to windows-build branch
+      - name: Publish release
         if: always()
         shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          mkdir -p ../publish
-          cp -f dist/Silverback-VST3-win64.zip ../publish/ 2>/dev/null || true
-          cp -f configure.log build.log ../publish/ 2>/dev/null || true
-          echo "build job status: ${{ job.status }}" > ../publish/STATUS.txt
-          git config user.name "github-actions"
-          git config user.email "actions@github.com"
-          git checkout --orphan windows-build
-          git rm -rf . -q
-          cp -f ../publish/* .
-          git add -A
-          git commit -q -m "Windows build result (${{ job.status }})"
-          git push -f origin windows-build
+          TAG="build-${{ github.run_number }}"
+          FILES=""
+          for f in dist/Silverback-VST3-win64.zip configure.log build.log; do [ -f "$f" ] && FILES="$FILES $f"; done
+          gh release create "$TAG" $FILES --title "Windows build $TAG (${{ job.status }})" --notes "Job status: ${{ job.status }}"
