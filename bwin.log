@@ -1,0 +1,506 @@
+[  2%] Generating Silverback_artefacts/JuceLibraryCode/Silverback_resources.rc
+[  5%] Building VST3 manifest helper for Silverback
+[  8%] Building CXX object CMakeFiles/Silverback.dir/source/PluginProcessor.cpp.obj
+[ 10%] Building CXX object CMakeFiles/Silverback.dir/source/PluginEditor.cpp.obj
+[ 13%] Building CXX object CMakeFiles/Silverback.dir/home/claude/overdub/build/_deps/juce-src/modules/juce_audio_processors/juce_audio_processors.cpp.obj
+[ 16%] Building CXX object CMakeFiles/Silverback.dir/home/claude/overdub/build/_deps/juce-src/modules/juce_gui_basics/juce_gui_basics.cpp.obj
+[ 18%] Building CXX object CMakeFiles/Silverback.dir/home/claude/overdub/build/_deps/juce-src/modules/juce_gui_extra/juce_gui_extra.cpp.obj
+[ 21%] Building CXX object CMakeFiles/Silverback.dir/home/claude/overdub/build/_deps/juce-src/modules/juce_gui_basics/juce_gui_basics_2.cpp.obj
+[ 24%] Building RC object CMakeFiles/Silverback_rc_lib.dir/Silverback_artefacts/JuceLibraryCode/Silverback_resources.rc.res
+In file included from /home/claude/overdub/build/_deps/juce-src/modules/juce_core/juce_core.h:77,
+                 from /home/claude/overdub/build/_deps/juce-src/modules/juce_graphics/juce_graphics.h:67,
+                 from /home/claude/overdub/build/_deps/juce-src/modules/juce_gui_basics/juce_gui_basics.h:68,
+                 from /home/claude/overdub/build/_deps/juce-src/modules/juce_gui_basics/juce_gui_basics_2.cpp:44:
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/system/juce_TargetPlatform.h:113:6: error: #error "MinGW is not supported. Please use an alternative compiler."
+  113 |     #error "MinGW is not supported. Please use an alternative compiler."
+      |      ^~~~~
+In file included from /home/claude/overdub/build/_deps/juce-src/modules/juce_core/juce_core.h:77,
+                 from /home/claude/overdub/build/_deps/juce-src/modules/juce_graphics/juce_graphics.h:67,
+                 from /home/claude/overdub/build/_deps/juce-src/modules/juce_gui_basics/juce_gui_basics.h:68,
+                 from /home/claude/overdub/build/_deps/juce-src/modules/juce_gui_basics/juce_gui_basics.cpp:55:
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/system/juce_TargetPlatform.h:113:6: error: #error "MinGW is not supported. Please use an alternative compiler."
+  113 |     #error "MinGW is not supported. Please use an alternative compiler."
+      |      ^~~~~
+In file included from /home/claude/overdub/build/_deps/juce-src/modules/juce_core/juce_core.h:77,
+                 from /home/claude/overdub/build/_deps/juce-src/modules/juce_audio_basics/juce_audio_basics.h:66,
+                 from /home/claude/overdub/build/_deps/juce-src/modules/juce_audio_processors_headless/juce_audio_processors_headless.h:66,
+                 from /home/claude/overdub/build/_deps/juce-src/modules/juce_audio_processors/juce_audio_processors.h:64,
+                 from /home/claude/silverback-plugin/source/PluginProcessor.h:2,
+                 from /home/claude/silverback-plugin/source/PluginProcessor.cpp:1:
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/system/juce_TargetPlatform.h:113:6: error: #error "MinGW is not supported. Please use an alternative compiler."
+  113 |     #error "MinGW is not supported. Please use an alternative compiler."
+      |      ^~~~~
+In file included from /home/claude/overdub/build/_deps/juce-src/modules/juce_core/juce_core.h:77,
+                 from /home/claude/overdub/build/_deps/juce-src/modules/juce_audio_basics/juce_audio_basics.h:66,
+                 from /home/claude/overdub/build/_deps/juce-src/modules/juce_audio_processors_headless/juce_audio_processors_headless.h:66,
+                 from /home/claude/overdub/build/_deps/juce-src/modules/juce_audio_processors/juce_audio_processors.h:64,
+                 from /home/claude/silverback-plugin/source/PluginEditor.h:2,
+                 from /home/claude/silverback-plugin/source/PluginEditor.cpp:1:
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/system/juce_TargetPlatform.h:113:6: error: #error "MinGW is not supported. Please use an alternative compiler."
+  113 |     #error "MinGW is not supported. Please use an alternative compiler."
+      |      ^~~~~
+In file included from /home/claude/overdub/build/_deps/juce-src/modules/juce_core/juce_core.h:77,
+                 from /home/claude/overdub/build/_deps/juce-src/modules/juce_graphics/juce_graphics.h:67,
+                 from /home/claude/overdub/build/_deps/juce-src/modules/juce_gui_basics/juce_gui_basics.h:68,
+                 from /home/claude/overdub/build/_deps/juce-src/modules/juce_gui_extra/juce_gui_extra.h:68,
+                 from /home/claude/overdub/build/_deps/juce-src/modules/juce_gui_extra/juce_gui_extra.cpp:57:
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/system/juce_TargetPlatform.h:113:6: error: #error "MinGW is not supported. Please use an alternative compiler."
+  113 |     #error "MinGW is not supported. Please use an alternative compiler."
+      |      ^~~~~
+In file included from /home/claude/overdub/build/_deps/juce-src/modules/juce_core/juce_core.h:77,
+                 from /home/claude/overdub/build/_deps/juce-src/modules/juce_audio_basics/juce_audio_basics.h:66,
+                 from /home/claude/overdub/build/_deps/juce-src/modules/juce_audio_processors_headless/juce_audio_processors_headless.h:66,
+                 from /home/claude/overdub/build/_deps/juce-src/modules/juce_audio_processors/juce_audio_processors.h:64,
+                 from /home/claude/overdub/build/_deps/juce-src/modules/juce_audio_processors/juce_audio_processors.cpp:51:
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/system/juce_TargetPlatform.h:113:6: error: #error "MinGW is not supported. Please use an alternative compiler."
+  113 |     #error "MinGW is not supported. Please use an alternative compiler."
+      |      ^~~~~
+-- The CXX compiler identification is GNU 13.0.0
+[ 24%] Built target Silverback_rc_lib
+[ 27%] Building CXX object CMakeFiles/Silverback.dir/home/claude/overdub/build/_deps/juce-src/modules/juce_gui_basics/juce_gui_basics_3.cpp.obj
+-- Detecting CXX compiler ABI info
+In file included from /home/claude/overdub/build/_deps/juce-src/modules/juce_core/juce_core.h:77,
+                 from /home/claude/overdub/build/_deps/juce-src/modules/juce_graphics/juce_graphics.h:67,
+                 from /home/claude/overdub/build/_deps/juce-src/modules/juce_gui_basics/juce_gui_basics.h:68,
+                 from /home/claude/overdub/build/_deps/juce-src/modules/juce_gui_basics/juce_gui_basics_3.cpp:44:
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/system/juce_TargetPlatform.h:113:6: error: #error "MinGW is not supported. Please use an alternative compiler."
+  113 |     #error "MinGW is not supported. Please use an alternative compiler."
+      |      ^~~~~
+-- Detecting CXX compiler ABI info - failed
+-- Check for working CXX compiler: /usr/bin/x86_64-w64-mingw32-g++
+-- Check for working CXX compiler: /usr/bin/x86_64-w64-mingw32-g++ - works
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done (1.0s)
+-- Generating done (0.0s)
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    CMAKE_RC_COMPILER
+
+
+-- Build files have been written to: /home/claude/silverback-plugin/build-win/vst3_helpers/Silverback
+gmake[4]: warning: jobserver unavailable: using -j1.  Add '+' to parent make rule.
+[ 50%] Building CXX object CMakeFiles/vst3_helper.dir/home/claude/overdub/build/_deps/juce-src/modules/juce_audio_plugin_client/VST3/juce_VST3ManifestHelper.cpp.o
+In file included from /home/claude/overdub/build/_deps/juce-src/modules/juce_core/system/juce_CompilerWarnings.h:37,
+                 from /home/claude/overdub/build/_deps/juce-src/modules/juce_audio_plugin_client/VST3/juce_VST3ManifestHelper.cpp:47:
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/system/juce_TargetPlatform.h:113:6: error: #error "MinGW is not supported. Please use an alternative compiler."
+  113 |     #error "MinGW is not supported. Please use an alternative compiler."
+      |      ^~~~~
+In file included from /home/claude/overdub/build/_deps/juce-src/modules/juce_core/juce_core.h:241:
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/memory/juce_Memory.h: In function 'void juce::zeromem(void*, size_t)':
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/memory/juce_Memory.h:40:71: error: 'memset' was not declared in this scope
+   40 | inline void zeromem (void* memory, size_t numBytes) noexcept        { memset (memory, 0, numBytes); }
+      |                                                                       ^~~~~~
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/memory/juce_Memory.h:1:1: note: 'memset' is defined in header '<cstring>'; did you forget to '#include <cstring>'?
+  +++ |+#include <cstring>
+    1 | /*
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/memory/juce_Memory.h: In function 'void juce::zerostruct(Type&)':
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/memory/juce_Memory.h:44:71: error: there are no arguments to 'memset' that depend on a template parameter, so a declaration of 'memset' must be available [-fpermissive]
+   44 | inline void zerostruct (Type& structure) noexcept                   { memset ((void*) &structure, 0, sizeof (structure)); }
+      |                                                                       ^~~~~~
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/memory/juce_Memory.h:44:71: note: (if you use '-fpermissive', G++ will accept your code, but allowing the use of an undeclared name is deprecated)
+In file included from /home/claude/overdub/build/_deps/juce-src/modules/juce_core/juce_core.h:249:
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_UTF8.h: In member function 'size_t juce::CharPointer_UTF8::sizeInBytes() const':
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_UTF8.h:213:16: error: 'strlen' was not declared in this scope
+  213 |         return strlen (data) + 1;
+      |                ^~~~~~
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_UTF8.h:1:1: note: 'strlen' is defined in header '<cstring>'; did you forget to '#include <cstring>'?
+  +++ |+#include <cstring>
+    1 | /*
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_UTF8.h: In member function 'juce::CharPointer_UTF8 juce::CharPointer_UTF8::findTerminatingNull() const':
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_UTF8.h:257:41: error: 'strlen' was not declared in this scope
+  257 |         return CharPointer_UTF8 (data + strlen (data));
+      |                                         ^~~~~~
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_UTF8.h:257:41: note: 'strlen' is defined in header '<cstring>'; did you forget to '#include <cstring>'?
+In file included from /home/claude/overdub/build/_deps/juce-src/modules/juce_core/juce_core.h:252:
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_ASCII.h: In member function 'size_t juce::CharPointer_ASCII::length() const':
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_ASCII.h:169:25: error: 'strlen' was not declared in this scope
+  169 |         return (size_t) strlen (data);
+      |                         ^~~~~~
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_ASCII.h:1:1: note: 'strlen' is defined in header '<cstring>'; did you forget to '#include <cstring>'?
+  +++ |+#include <cstring>
+    1 | /*
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_ASCII.h: In member function 'int juce::CharPointer_ASCII::compare(juce::CharPointer_ASCII) const':
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_ASCII.h:253:16: error: 'strcmp' was not declared in this scope
+  253 |         return strcmp (data, other.data);
+      |                ^~~~~~
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_ASCII.h:253:16: note: 'strcmp' is defined in header '<cstring>'; did you forget to '#include <cstring>'?
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_ASCII.h: In member function 'int juce::CharPointer_ASCII::compareUpTo(juce::CharPointer_ASCII, int) const':
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_ASCII.h:266:16: error: 'strncmp' was not declared in this scope
+  266 |         return strncmp (data, other.data, (size_t) maxChars);
+      |                ^~~~~~~
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_ASCII.h:266:16: note: 'strncmp' is defined in header '<cstring>'; did you forget to '#include <cstring>'?
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_ASCII.h: In member function 'int juce::CharPointer_ASCII::compareIgnoreCase(juce::CharPointer_ASCII) const':
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_ASCII.h:281:16: error: 'stricmp' was not declared in this scope
+  281 |         return stricmp (data, other.data);
+      |                ^~~~~~~
+In file included from /home/claude/overdub/build/_deps/juce-src/modules/juce_core/juce_core.h:241:
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/memory/juce_Memory.h: In function 'void juce::zeromem(void*, size_t)':
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/memory/juce_Memory.h:40:71: error: 'memset' was not declared in this scope
+   40 | inline void zeromem (void* memory, size_t numBytes) noexcept        { memset (memory, 0, numBytes); }
+      |                                                                       ^~~~~~
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/memory/juce_Memory.h:1:1: note: 'memset' is defined in header '<cstring>'; did you forget to '#include <cstring>'?
+  +++ |+#include <cstring>
+    1 | /*
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/memory/juce_Memory.h: In function 'void juce::zerostruct(Type&)':
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/memory/juce_Memory.h:44:71: error: there are no arguments to 'memset' that depend on a template parameter, so a declaration of 'memset' must be available [-fpermissive]
+   44 | inline void zerostruct (Type& structure) noexcept                   { memset ((void*) &structure, 0, sizeof (structure)); }
+      |                                                                       ^~~~~~
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/memory/juce_Memory.h:44:71: note: (if you use '-fpermissive', G++ will accept your code, but allowing the use of an undeclared name is deprecated)
+In file included from /home/claude/overdub/build/_deps/juce-src/modules/juce_core/juce_core.h:249:
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_UTF8.h: In member function 'size_t juce::CharPointer_UTF8::sizeInBytes() const':
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_UTF8.h:213:16: error: 'strlen' was not declared in this scope
+  213 |         return strlen (data) + 1;
+      |                ^~~~~~
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_UTF8.h:1:1: note: 'strlen' is defined in header '<cstring>'; did you forget to '#include <cstring>'?
+  +++ |+#include <cstring>
+    1 | /*
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_UTF8.h: In member function 'juce::CharPointer_UTF8 juce::CharPointer_UTF8::findTerminatingNull() const':
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_UTF8.h:257:41: error: 'strlen' was not declared in this scope
+  257 |         return CharPointer_UTF8 (data + strlen (data));
+      |                                         ^~~~~~
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_UTF8.h:257:41: note: 'strlen' is defined in header '<cstring>'; did you forget to '#include <cstring>'?
+In file included from /home/claude/overdub/build/_deps/juce-src/modules/juce_core/juce_core.h:252:
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_ASCII.h: In member function 'size_t juce::CharPointer_ASCII::length() const':
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_ASCII.h:169:25: error: 'strlen' was not declared in this scope
+  169 |         return (size_t) strlen (data);
+      |                         ^~~~~~
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_ASCII.h:1:1: note: 'strlen' is defined in header '<cstring>'; did you forget to '#include <cstring>'?
+  +++ |+#include <cstring>
+    1 | /*
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_ASCII.h: In member function 'int juce::CharPointer_ASCII::compare(juce::CharPointer_ASCII) const':
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_ASCII.h:253:16: error: 'strcmp' was not declared in this scope
+  253 |         return strcmp (data, other.data);
+      |                ^~~~~~
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_ASCII.h:253:16: note: 'strcmp' is defined in header '<cstring>'; did you forget to '#include <cstring>'?
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_ASCII.h: In member function 'int juce::CharPointer_ASCII::compareUpTo(juce::CharPointer_ASCII, int) const':
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_ASCII.h:266:16: error: 'strncmp' was not declared in this scope
+  266 |         return strncmp (data, other.data, (size_t) maxChars);
+      |                ^~~~~~~
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_ASCII.h:266:16: note: 'strncmp' is defined in header '<cstring>'; did you forget to '#include <cstring>'?
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_ASCII.h: In member function 'int juce::CharPointer_ASCII::compareIgnoreCase(juce::CharPointer_ASCII) const':
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_ASCII.h:281:16: error: 'stricmp' was not declared in this scope
+  281 |         return stricmp (data, other.data);
+      |                ^~~~~~~
+In file included from /home/claude/overdub/build/_deps/juce-src/modules/juce_core/juce_core.h:241:
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/memory/juce_Memory.h: In function 'void juce::zeromem(void*, size_t)':
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/memory/juce_Memory.h:40:71: error: 'memset' was not declared in this scope
+   40 | inline void zeromem (void* memory, size_t numBytes) noexcept        { memset (memory, 0, numBytes); }
+      |                                                                       ^~~~~~
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/memory/juce_Memory.h:1:1: note: 'memset' is defined in header '<cstring>'; did you forget to '#include <cstring>'?
+  +++ |+#include <cstring>
+    1 | /*
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/memory/juce_Memory.h: In function 'void juce::zerostruct(Type&)':
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/memory/juce_Memory.h:44:71: error: there are no arguments to 'memset' that depend on a template parameter, so a declaration of 'memset' must be available [-fpermissive]
+   44 | inline void zerostruct (Type& structure) noexcept                   { memset ((void*) &structure, 0, sizeof (structure)); }
+      |                                                                       ^~~~~~
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/memory/juce_Memory.h:44:71: note: (if you use '-fpermissive', G++ will accept your code, but allowing the use of an undeclared name is deprecated)
+In file included from /home/claude/overdub/build/_deps/juce-src/modules/juce_core/juce_core.h:241:
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/memory/juce_Memory.h: In function 'void juce::zeromem(void*, size_t)':
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/memory/juce_Memory.h:40:71: error: 'memset' was not declared in this scope
+   40 | inline void zeromem (void* memory, size_t numBytes) noexcept        { memset (memory, 0, numBytes); }
+      |                                                                       ^~~~~~
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/memory/juce_Memory.h:1:1: note: 'memset' is defined in header '<cstring>'; did you forget to '#include <cstring>'?
+  +++ |+#include <cstring>
+    1 | /*
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/memory/juce_Memory.h: In function 'void juce::zerostruct(Type&)':
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/memory/juce_Memory.h:44:71: error: there are no arguments to 'memset' that depend on a template parameter, so a declaration of 'memset' must be available [-fpermissive]
+   44 | inline void zerostruct (Type& structure) noexcept                   { memset ((void*) &structure, 0, sizeof (structure)); }
+      |                                                                       ^~~~~~
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/memory/juce_Memory.h:44:71: note: (if you use '-fpermissive', G++ will accept your code, but allowing the use of an undeclared name is deprecated)
+In file included from /home/claude/overdub/build/_deps/juce-src/modules/juce_core/juce_core.h:249:
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_UTF8.h: In member function 'size_t juce::CharPointer_UTF8::sizeInBytes() const':
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_UTF8.h:213:16: error: 'strlen' was not declared in this scope
+  213 |         return strlen (data) + 1;
+      |                ^~~~~~
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_UTF8.h:1:1: note: 'strlen' is defined in header '<cstring>'; did you forget to '#include <cstring>'?
+  +++ |+#include <cstring>
+    1 | /*
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_UTF8.h: In member function 'juce::CharPointer_UTF8 juce::CharPointer_UTF8::findTerminatingNull() const':
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_UTF8.h:257:41: error: 'strlen' was not declared in this scope
+  257 |         return CharPointer_UTF8 (data + strlen (data));
+      |                                         ^~~~~~
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_UTF8.h:257:41: note: 'strlen' is defined in header '<cstring>'; did you forget to '#include <cstring>'?
+In file included from /home/claude/overdub/build/_deps/juce-src/modules/juce_core/juce_core.h:249:
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_UTF8.h: In member function 'size_t juce::CharPointer_UTF8::sizeInBytes() const':
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_UTF8.h:213:16: error: 'strlen' was not declared in this scope
+  213 |         return strlen (data) + 1;
+      |                ^~~~~~
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_UTF8.h:1:1: note: 'strlen' is defined in header '<cstring>'; did you forget to '#include <cstring>'?
+  +++ |+#include <cstring>
+    1 | /*
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_UTF8.h: In member function 'juce::CharPointer_UTF8 juce::CharPointer_UTF8::findTerminatingNull() const':
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_UTF8.h:257:41: error: 'strlen' was not declared in this scope
+  257 |         return CharPointer_UTF8 (data + strlen (data));
+      |                                         ^~~~~~
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_UTF8.h:257:41: note: 'strlen' is defined in header '<cstring>'; did you forget to '#include <cstring>'?
+In file included from /home/claude/overdub/build/_deps/juce-src/modules/juce_core/juce_core.h:252:
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_ASCII.h: In member function 'size_t juce::CharPointer_ASCII::length() const':
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_ASCII.h:169:25: error: 'strlen' was not declared in this scope
+  169 |         return (size_t) strlen (data);
+      |                         ^~~~~~
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_ASCII.h:1:1: note: 'strlen' is defined in header '<cstring>'; did you forget to '#include <cstring>'?
+  +++ |+#include <cstring>
+    1 | /*
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_ASCII.h: In member function 'int juce::CharPointer_ASCII::compare(juce::CharPointer_ASCII) const':
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_ASCII.h:253:16: error: 'strcmp' was not declared in this scope
+  253 |         return strcmp (data, other.data);
+      |                ^~~~~~
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_ASCII.h:253:16: note: 'strcmp' is defined in header '<cstring>'; did you forget to '#include <cstring>'?
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_ASCII.h: In member function 'int juce::CharPointer_ASCII::compareUpTo(juce::CharPointer_ASCII, int) const':
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_ASCII.h:266:16: error: 'strncmp' was not declared in this scope
+  266 |         return strncmp (data, other.data, (size_t) maxChars);
+      |                ^~~~~~~
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_ASCII.h:266:16: note: 'strncmp' is defined in header '<cstring>'; did you forget to '#include <cstring>'?
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_ASCII.h: In member function 'int juce::CharPointer_ASCII::compareIgnoreCase(juce::CharPointer_ASCII) const':
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_ASCII.h:281:16: error: 'stricmp' was not declared in this scope
+  281 |         return stricmp (data, other.data);
+      |                ^~~~~~~
+In file included from /home/claude/overdub/build/_deps/juce-src/modules/juce_core/juce_core.h:309:
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/containers/juce_HashMap.h: In static member function 'static int juce::DefaultHashFunctions::generateHash(const void*, int)':
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/containers/juce_HashMap.h:61:109: error: cast from 'const void*' to 'juce::pointer_sized_uint' {aka 'unsigned int'} loses precision [-fpermissive]
+   61 |     static int generateHash (const void* key, int upperLimit) noexcept      { return generateHash ((uint64) (pointer_sized_uint) key, upperLimit); }
+      |                                                                                                             ^~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /home/claude/overdub/build/_deps/juce-src/modules/juce_core/juce_core.h:252:
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_ASCII.h: In member function 'size_t juce::CharPointer_ASCII::length() const':
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_ASCII.h:169:25: error: 'strlen' was not declared in this scope
+  169 |         return (size_t) strlen (data);
+      |                         ^~~~~~
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_ASCII.h:1:1: note: 'strlen' is defined in header '<cstring>'; did you forget to '#include <cstring>'?
+  +++ |+#include <cstring>
+    1 | /*
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_ASCII.h: In member function 'int juce::CharPointer_ASCII::compare(juce::CharPointer_ASCII) const':
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_ASCII.h:253:16: error: 'strcmp' was not declared in this scope
+  253 |         return strcmp (data, other.data);
+      |                ^~~~~~
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_ASCII.h:253:16: note: 'strcmp' is defined in header '<cstring>'; did you forget to '#include <cstring>'?
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_ASCII.h: In member function 'int juce::CharPointer_ASCII::compareUpTo(juce::CharPointer_ASCII, int) const':
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_ASCII.h:266:16: error: 'strncmp' was not declared in this scope
+  266 |         return strncmp (data, other.data, (size_t) maxChars);
+      |                ^~~~~~~
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_ASCII.h:266:16: note: 'strncmp' is defined in header '<cstring>'; did you forget to '#include <cstring>'?
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_ASCII.h: In member function 'int juce::CharPointer_ASCII::compareIgnoreCase(juce::CharPointer_ASCII) const':
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/text/juce_CharPointer_ASCII.h:281:16: error: 'stricmp' was not declared in this scope
+  281 |         return stricmp (data, other.data);
+      |                ^~~~~~~
+In file included from /home/claude/overdub/build/_deps/juce-src/modules/juce_core/juce_core.h:309:
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/containers/juce_HashMap.h: In static member function 'static int juce::DefaultHashFunctions::generateHash(const void*, int)':
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/containers/juce_HashMap.h:61:109: error: cast from 'const void*' to 'juce::pointer_sized_uint' {aka 'unsigned int'} loses precision [-fpermissive]
+   61 |     static int generateHash (const void* key, int upperLimit) noexcept      { return generateHash ((uint64) (pointer_sized_uint) key, upperLimit); }
+      |                                                                                                             ^~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /home/claude/overdub/build/_deps/juce-src/modules/juce_core/juce_core.h:309:
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/containers/juce_HashMap.h: In static member function 'static int juce::DefaultHashFunctions::generateHash(const void*, int)':
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/containers/juce_HashMap.h:61:109: error: cast from 'const void*' to 'juce::pointer_sized_uint' {aka 'unsigned int'} loses precision [-fpermissive]
+   61 |     static int generateHash (const void* key, int upperLimit) noexcept      { return generateHash ((uint64) (pointer_sized_uint) key, upperLimit); }
+      |                                                                                                             ^~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /home/claude/overdub/build/_deps/juce-src/modules/juce_core/juce_core.h:309:
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/containers/juce_HashMap.h: In static member function 'static int juce::DefaultHashFunctions::generateHash(const void*, int)':
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/containers/juce_HashMap.h:61:109: error: cast from 'const void*' to 'juce::pointer_sized_uint' {aka 'unsigned int'} loses precision [-fpermissive]
+   61 |     static int generateHash (const void* key, int upperLimit) noexcept      { return generateHash ((uint64) (pointer_sized_uint) key, upperLimit); }
+      |                                                                                                             ^~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /home/claude/overdub/build/_deps/juce-src/modules/juce_core/juce_core.h:208:
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/native/juce_BasicNativeHeaders.h:146: warning: ignoring '#pragma comment ' [-Wunknown-pragmas]
+  146 |   #pragma comment (lib, "kernel32.lib")
+      | 
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/native/juce_BasicNativeHeaders.h:147: warning: ignoring '#pragma comment ' [-Wunknown-pragmas]
+  147 |   #pragma comment (lib, "user32.lib")
+      | 
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/native/juce_BasicNativeHeaders.h:148: warning: ignoring '#pragma comment ' [-Wunknown-pragmas]
+  148 |   #pragma comment (lib, "wininet.lib")
+      | 
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/native/juce_BasicNativeHeaders.h:149: warning: ignoring '#pragma comment ' [-Wunknown-pragmas]
+  149 |   #pragma comment (lib, "advapi32.lib")
+      | 
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/native/juce_BasicNativeHeaders.h:150: warning: ignoring '#pragma comment ' [-Wunknown-pragmas]
+  150 |   #pragma comment (lib, "ws2_32.lib")
+      | 
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/native/juce_BasicNativeHeaders.h:151: warning: ignoring '#pragma comment ' [-Wunknown-pragmas]
+  151 |   #pragma comment (lib, "version.lib")
+      | 
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/native/juce_BasicNativeHeaders.h:152: warning: ignoring '#pragma comment ' [-Wunknown-pragmas]
+  152 |   #pragma comment (lib, "shlwapi.lib")
+      | 
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/native/juce_BasicNativeHeaders.h:153: warning: ignoring '#pragma comment ' [-Wunknown-pragmas]
+  153 |   #pragma comment (lib, "winmm.lib")
+      | 
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/native/juce_BasicNativeHeaders.h:165: warning: ignoring '#pragma comment ' [-Wunknown-pragmas]
+  165 |     #pragma comment (lib, "comsupp.lib")
+      | 
+In file included from /home/claude/overdub/build/_deps/juce-src/modules/juce_core/juce_core.h:208:
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/native/juce_BasicNativeHeaders.h:146: warning: ignoring '#pragma comment ' [-Wunknown-pragmas]
+  146 |   #pragma comment (lib, "kernel32.lib")
+      | 
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/native/juce_BasicNativeHeaders.h:147: warning: ignoring '#pragma comment ' [-Wunknown-pragmas]
+  147 |   #pragma comment (lib, "user32.lib")
+      | 
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/native/juce_BasicNativeHeaders.h:148: warning: ignoring '#pragma comment ' [-Wunknown-pragmas]
+  148 |   #pragma comment (lib, "wininet.lib")
+      | 
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/native/juce_BasicNativeHeaders.h:149: warning: ignoring '#pragma comment ' [-Wunknown-pragmas]
+  149 |   #pragma comment (lib, "advapi32.lib")
+      | 
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/native/juce_BasicNativeHeaders.h:150: warning: ignoring '#pragma comment ' [-Wunknown-pragmas]
+  150 |   #pragma comment (lib, "ws2_32.lib")
+      | 
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/native/juce_BasicNativeHeaders.h:151: warning: ignoring '#pragma comment ' [-Wunknown-pragmas]
+  151 |   #pragma comment (lib, "version.lib")
+      | 
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/native/juce_BasicNativeHeaders.h:152: warning: ignoring '#pragma comment ' [-Wunknown-pragmas]
+  152 |   #pragma comment (lib, "shlwapi.lib")
+      | 
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/native/juce_BasicNativeHeaders.h:153: warning: ignoring '#pragma comment ' [-Wunknown-pragmas]
+  153 |   #pragma comment (lib, "winmm.lib")
+      | 
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/native/juce_BasicNativeHeaders.h:165: warning: ignoring '#pragma comment ' [-Wunknown-pragmas]
+  165 |     #pragma comment (lib, "comsupp.lib")
+      | 
+In file included from /home/claude/overdub/build/_deps/juce-src/modules/juce_core/juce_core.h:208:
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/native/juce_BasicNativeHeaders.h:146: warning: ignoring '#pragma comment ' [-Wunknown-pragmas]
+  146 |   #pragma comment (lib, "kernel32.lib")
+      | 
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/native/juce_BasicNativeHeaders.h:147: warning: ignoring '#pragma comment ' [-Wunknown-pragmas]
+  147 |   #pragma comment (lib, "user32.lib")
+      | 
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/native/juce_BasicNativeHeaders.h:148: warning: ignoring '#pragma comment ' [-Wunknown-pragmas]
+  148 |   #pragma comment (lib, "wininet.lib")
+      | 
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/native/juce_BasicNativeHeaders.h:149: warning: ignoring '#pragma comment ' [-Wunknown-pragmas]
+  149 |   #pragma comment (lib, "advapi32.lib")
+      | 
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/native/juce_BasicNativeHeaders.h:150: warning: ignoring '#pragma comment ' [-Wunknown-pragmas]
+  150 |   #pragma comment (lib, "ws2_32.lib")
+      | 
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/native/juce_BasicNativeHeaders.h:151: warning: ignoring '#pragma comment ' [-Wunknown-pragmas]
+  151 |   #pragma comment (lib, "version.lib")
+      | 
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/native/juce_BasicNativeHeaders.h:152: warning: ignoring '#pragma comment ' [-Wunknown-pragmas]
+  152 |   #pragma comment (lib, "shlwapi.lib")
+      | 
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/native/juce_BasicNativeHeaders.h:153: warning: ignoring '#pragma comment ' [-Wunknown-pragmas]
+  153 |   #pragma comment (lib, "winmm.lib")
+      | 
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/native/juce_BasicNativeHeaders.h:165: warning: ignoring '#pragma comment ' [-Wunknown-pragmas]
+  165 |     #pragma comment (lib, "comsupp.lib")
+      | 
+In file included from /home/claude/overdub/build/_deps/juce-src/modules/juce_audio_basics/juce_audio_basics.h:95:
+/home/claude/overdub/build/_deps/juce-src/modules/juce_audio_basics/buffers/juce_AudioDataConverters.h: In member function 'void juce::AudioData::UInt8::clearMultiple(int)':
+/home/claude/overdub/build/_deps/juce-src/modules/juce_audio_basics/buffers/juce_AudioDataConverters.h:152:67: error: 'memset' was not declared in this scope
+  152 |         inline void clearMultiple (int num) noexcept            { memset (data, 128, (size_t) num) ;}
+      |                                                                   ^~~~~~
+/home/claude/overdub/build/_deps/juce-src/modules/juce_audio_basics/buffers/juce_AudioDataConverters.h:1:1: note: 'memset' is defined in header '<cstring>'; did you forget to '#include <cstring>'?
+  +++ |+#include <cstring>
+    1 | /*
+In file included from /home/claude/overdub/build/_deps/juce-src/modules/juce_audio_basics/juce_audio_basics.h:95:
+/home/claude/overdub/build/_deps/juce-src/modules/juce_audio_basics/buffers/juce_AudioDataConverters.h: In member function 'void juce::AudioData::UInt8::clearMultiple(int)':
+/home/claude/overdub/build/_deps/juce-src/modules/juce_audio_basics/buffers/juce_AudioDataConverters.h:152:67: error: 'memset' was not declared in this scope
+  152 |         inline void clearMultiple (int num) noexcept            { memset (data, 128, (size_t) num) ;}
+      |                                                                   ^~~~~~
+/home/claude/overdub/build/_deps/juce-src/modules/juce_audio_basics/buffers/juce_AudioDataConverters.h:1:1: note: 'memset' is defined in header '<cstring>'; did you forget to '#include <cstring>'?
+  +++ |+#include <cstring>
+    1 | /*
+/home/claude/overdub/build/_deps/juce-src/modules/juce_gui_basics/juce_gui_basics.cpp:87:11: fatal error: d2d1_3.h: No such file or directory
+   87 |  #include <d2d1_3.h>
+      |           ^~~~~~~~~~
+compilation terminated.
+gmake[3]: *** [CMakeFiles/Silverback.dir/build.make:137: CMakeFiles/Silverback.dir/home/claude/overdub/build/_deps/juce-src/modules/juce_gui_basics/juce_gui_basics.cpp.obj] Error 1
+gmake[3]: *** Waiting for unfinished jobs....
+In file included from /home/claude/overdub/build/_deps/juce-src/modules/juce_audio_basics/midi/ump/juce_UMP.h:42,
+                 from /home/claude/overdub/build/_deps/juce-src/modules/juce_audio_basics/juce_audio_basics.h:140:
+/home/claude/overdub/build/_deps/juce-src/modules/juce_audio_basics/midi/ump/juce_UMPFactory.h: In static member function 'static juce::universal_midi_packets::PacketX2 juce::universal_midi_packets::Factory::Detail::makeSysEx(uint8_t, juce::universal_midi_packets::SysEx7::Kind, juce::Span<const std::byte>)':
+/home/claude/overdub/build/_deps/juce-src/modules/juce_audio_basics/midi/ump/juce_UMPFactory.h:303:18: error: 'memcpy' is not a member of 'std'; did you mean 'wmemcpy'?
+  303 |             std::memcpy (bytes.data() + 2, data.data(), data.size());
+      |                  ^~~~~~
+      |                  wmemcpy
+/home/claude/overdub/build/_deps/juce-src/modules/juce_audio_basics/midi/ump/juce_UMPFactory.h: In static member function 'static juce::universal_midi_packets::PacketX4 juce::universal_midi_packets::Factory::Detail::makeSysEx8(uint8_t, std::byte, uint8_t, juce::Span<const std::byte>)':
+/home/claude/overdub/build/_deps/juce-src/modules/juce_audio_basics/midi/ump/juce_UMPFactory.h:324:18: error: 'memcpy' is not a member of 'std'; did you mean 'wmemcpy'?
+  324 |             std::memcpy (bytes.data() + dataStart, data.data(), data.size());
+      |                  ^~~~~~
+      |                  wmemcpy
+In file included from /home/claude/overdub/build/_deps/juce-src/modules/juce_audio_basics/midi/ump/juce_UMP.h:42,
+                 from /home/claude/overdub/build/_deps/juce-src/modules/juce_audio_basics/juce_audio_basics.h:140:
+/home/claude/overdub/build/_deps/juce-src/modules/juce_audio_basics/midi/ump/juce_UMPFactory.h: In static member function 'static juce::universal_midi_packets::PacketX2 juce::universal_midi_packets::Factory::Detail::makeSysEx(uint8_t, juce::universal_midi_packets::SysEx7::Kind, juce::Span<const std::byte>)':
+/home/claude/overdub/build/_deps/juce-src/modules/juce_audio_basics/midi/ump/juce_UMPFactory.h:303:18: error: 'memcpy' is not a member of 'std'; did you mean 'wmemcpy'?
+  303 |             std::memcpy (bytes.data() + 2, data.data(), data.size());
+      |                  ^~~~~~
+      |                  wmemcpy
+/home/claude/overdub/build/_deps/juce-src/modules/juce_audio_basics/midi/ump/juce_UMPFactory.h: In static member function 'static juce::universal_midi_packets::PacketX4 juce::universal_midi_packets::Factory::Detail::makeSysEx8(uint8_t, std::byte, uint8_t, juce::Span<const std::byte>)':
+/home/claude/overdub/build/_deps/juce-src/modules/juce_audio_basics/midi/ump/juce_UMPFactory.h:324:18: error: 'memcpy' is not a member of 'std'; did you mean 'wmemcpy'?
+  324 |             std::memcpy (bytes.data() + dataStart, data.data(), data.size());
+      |                  ^~~~~~
+      |                  wmemcpy
+gmake[6]: *** [CMakeFiles/vst3_helper.dir/build.make:76: CMakeFiles/vst3_helper.dir/home/claude/overdub/build/_deps/juce-src/modules/juce_audio_plugin_client/VST3/juce_VST3ManifestHelper.cpp.o] Error 1
+gmake[5]: *** [CMakeFiles/Makefile2:83: CMakeFiles/vst3_helper.dir/all] Error 2
+gmake[4]: *** [Makefile:91: all] Error 2
+gmake[3]: *** [CMakeFiles/Silverback_vst3_helper.dir/build.make:72: CMakeFiles/Silverback_vst3_helper] Error 2
+gmake[2]: *** [CMakeFiles/Makefile2:290: CMakeFiles/Silverback_vst3_helper.dir/all] Error 2
+gmake[2]: *** Waiting for unfinished jobs....
+In file included from /home/claude/overdub/build/_deps/juce-src/modules/juce_gui_basics/juce_gui_basics_2.cpp:56:
+/home/claude/overdub/build/_deps/juce-src/modules/juce_gui_basics/positioning/juce_RelativeCoordinatePositioner.cpp: In member function 'virtual juce::String juce::MarkerListScope::getScopeUID() const':
+/home/claude/overdub/build/_deps/juce-src/modules/juce_gui_basics/positioning/juce_RelativeCoordinatePositioner.cpp:73:37: error: cast from 'void*' to 'juce::pointer_sized_int' {aka 'int'} loses precision [-fpermissive]
+   73 |         return String::toHexString ((pointer_sized_int) (void*) &component) + "m";
+      |                                     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/claude/overdub/build/_deps/juce-src/modules/juce_gui_basics/positioning/juce_RelativeCoordinatePositioner.cpp: In member function 'virtual juce::String juce::RelativeCoordinatePositionerBase::ComponentScope::getScopeUID() const':
+/home/claude/overdub/build/_deps/juce-src/modules/juce_gui_basics/positioning/juce_RelativeCoordinatePositioner.cpp:156:33: error: cast from 'void*' to 'juce::pointer_sized_int' {aka 'int'} loses precision [-fpermissive]
+  156 |     return String::toHexString ((pointer_sized_int) (void*) &component);
+      |                                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /home/claude/overdub/build/_deps/juce-src/modules/juce_core/juce_core.h:309:
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/containers/juce_HashMap.h: In static member function 'static int juce::DefaultHashFunctions::generateHash(const void*, int)':
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/containers/juce_HashMap.h:61:109: error: cast from 'const void*' to 'juce::pointer_sized_uint' {aka 'unsigned int'} loses precision [-fpermissive]
+   61 |     static int generateHash (const void* key, int upperLimit) noexcept      { return generateHash ((uint64) (pointer_sized_uint) key, upperLimit); }
+      |                                                                                                             ^~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /home/claude/overdub/build/_deps/juce-src/modules/juce_core/juce_core.h:309:
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/containers/juce_HashMap.h: In static member function 'static int juce::DefaultHashFunctions::generateHash(const void*, int)':
+/home/claude/overdub/build/_deps/juce-src/modules/juce_core/containers/juce_HashMap.h:61:109: error: cast from 'const void*' to 'juce::pointer_sized_uint' {aka 'unsigned int'} loses precision [-fpermissive]
+   61 |     static int generateHash (const void* key, int upperLimit) noexcept      { return generateHash ((uint64) (pointer_sized_uint) key, upperLimit); }
+      |                                                                                                             ^~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /home/claude/overdub/build/_deps/juce-src/modules/juce_events/juce_events.h:116,
+                 from /home/claude/overdub/build/_deps/juce-src/modules/juce_graphics/juce_graphics.h:68:
+/home/claude/overdub/build/_deps/juce-src/modules/juce_events/native/juce_HiddenMessageWindow_windows.h: In member function 'const WCHAR* juce::HiddenMessageWindow::getClassNameFromAtom()':
+/home/claude/overdub/build/_deps/juce-src/modules/juce_events/native/juce_HiddenMessageWindow_windows.h:81:55: warning: cast to pointer from integer of different size [-Wint-to-pointer-cast]
+   81 |     LPCTSTR getClassNameFromAtom() noexcept  { return (LPCTSTR) (pointer_sized_uint) atom; }
+      |                                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /home/claude/overdub/build/_deps/juce-src/modules/juce_audio_basics/midi/ump/juce_UMP.h:42,
+                 from /home/claude/overdub/build/_deps/juce-src/modules/juce_audio_basics/juce_audio_basics.h:140:
+/home/claude/overdub/build/_deps/juce-src/modules/juce_audio_basics/midi/ump/juce_UMPFactory.h: In static member function 'static juce::universal_midi_packets::PacketX2 juce::universal_midi_packets::Factory::Detail::makeSysEx(uint8_t, juce::universal_midi_packets::SysEx7::Kind, juce::Span<const std::byte>)':
+/home/claude/overdub/build/_deps/juce-src/modules/juce_audio_basics/midi/ump/juce_UMPFactory.h:303:18: error: 'memcpy' is not a member of 'std'; did you mean 'wmemcpy'?
+  303 |             std::memcpy (bytes.data() + 2, data.data(), data.size());
+      |                  ^~~~~~
+      |                  wmemcpy
+/home/claude/overdub/build/_deps/juce-src/modules/juce_audio_basics/midi/ump/juce_UMPFactory.h: In static member function 'static juce::universal_midi_packets::PacketX4 juce::universal_midi_packets::Factory::Detail::makeSysEx8(uint8_t, std::byte, uint8_t, juce::Span<const std::byte>)':
+/home/claude/overdub/build/_deps/juce-src/modules/juce_audio_basics/midi/ump/juce_UMPFactory.h:324:18: error: 'memcpy' is not a member of 'std'; did you mean 'wmemcpy'?
+  324 |             std::memcpy (bytes.data() + dataStart, data.data(), data.size());
+      |                  ^~~~~~
+      |                  wmemcpy
+gmake[3]: *** [CMakeFiles/Silverback.dir/build.make:152: CMakeFiles/Silverback.dir/home/claude/overdub/build/_deps/juce-src/modules/juce_gui_basics/juce_gui_basics_2.cpp.obj] Error 1
+In file included from /home/claude/overdub/build/_deps/juce-src/modules/juce_audio_processors_headless/juce_audio_processors_headless.h:145:
+/home/claude/overdub/build/_deps/juce-src/modules/juce_audio_processors_headless/processors/juce_AudioProcessor.h: At global scope:
+/home/claude/overdub/build/_deps/juce-src/modules/juce_audio_processors_headless/processors/juce_AudioProcessor.h:292:18: warning: 'virtual void juce::AudioProcessor::processBlock(juce::AudioBuffer<double>&, juce::MidiBuffer&)' was hidden [-Woverloaded-virtual=]
+  292 |     virtual void processBlock (AudioBuffer<double>& buffer,
+      |                  ^~~~~~~~~~~~
+/home/claude/silverback-plugin/source/PluginProcessor.h:15:10: note:   by 'virtual void SilverbackProcessor::processBlock(juce::AudioBuffer<float>&, juce::MidiBuffer&)'
+   15 |     void processBlock(juce::AudioBuffer<float>&, juce::MidiBuffer&) override;
+      |          ^~~~~~~~~~~~
+In file included from /home/claude/overdub/build/_deps/juce-src/modules/juce_audio_processors_headless/juce_audio_processors_headless.h:145:
+/home/claude/overdub/build/_deps/juce-src/modules/juce_audio_processors_headless/processors/juce_AudioProcessor.h: At global scope:
+/home/claude/overdub/build/_deps/juce-src/modules/juce_audio_processors_headless/processors/juce_AudioProcessor.h:292:18: warning: 'virtual void juce::AudioProcessor::processBlock(juce::AudioBuffer<double>&, juce::MidiBuffer&)' was hidden [-Woverloaded-virtual=]
+  292 |     virtual void processBlock (AudioBuffer<double>& buffer,
+      |                  ^~~~~~~~~~~~
+In file included from /home/claude/silverback-plugin/source/PluginEditor.h:5:
+/home/claude/silverback-plugin/source/PluginProcessor.h:15:10: note:   by 'virtual void SilverbackProcessor::processBlock(juce::AudioBuffer<float>&, juce::MidiBuffer&)'
+   15 |     void processBlock(juce::AudioBuffer<float>&, juce::MidiBuffer&) override;
+      |          ^~~~~~~~~~~~
+gmake[3]: *** [CMakeFiles/Silverback.dir/build.make:92: CMakeFiles/Silverback.dir/source/PluginEditor.cpp.obj] Error 1
+gmake[3]: *** [CMakeFiles/Silverback.dir/build.make:77: CMakeFiles/Silverback.dir/source/PluginProcessor.cpp.obj] Error 1
+In file included from /home/claude/overdub/build/_deps/juce-src/modules/juce_gui_extra/juce_gui_extra.cpp:159:
+/home/claude/overdub/build/_deps/juce-src/modules/juce_gui_extra/native/juce_SystemTrayIcon_windows.cpp: In constructor 'juce::SystemTrayIconComponent::Pimpl::Pimpl(juce::SystemTrayIconComponent&, HICON, HWND)':
+/home/claude/overdub/build/_deps/juce-src/modules/juce_gui_extra/native/juce_SystemTrayIcon_windows.cpp:59:31: error: cast from 'HWND' {aka 'HWND__*'} to 'juce::pointer_sized_int' {aka 'int'} loses precision [-fpermissive]
+   59 |         iconData.uID = (UINT) (pointer_sized_int) hwnd;
+      |                               ^~~~~~~~~~~~~~~~~~~~~~~~
+gmake[3]: *** [CMakeFiles/Silverback.dir/build.make:167: CMakeFiles/Silverback.dir/home/claude/overdub/build/_deps/juce-src/modules/juce_gui_basics/juce_gui_basics_3.cpp.obj] Error 1
+gmake[3]: *** [CMakeFiles/Silverback.dir/build.make:122: CMakeFiles/Silverback.dir/home/claude/overdub/build/_deps/juce-src/modules/juce_gui_extra/juce_gui_extra.cpp.obj] Error 1
+gmake[3]: *** [CMakeFiles/Silverback.dir/build.make:107: CMakeFiles/Silverback.dir/home/claude/overdub/build/_deps/juce-src/modules/juce_audio_processors/juce_audio_processors.cpp.obj] Error 1
+gmake[2]: *** [CMakeFiles/Makefile2:156: CMakeFiles/Silverback.dir/all] Error 2
+gmake[1]: *** [CMakeFiles/Makefile2:271: CMakeFiles/Silverback_VST3.dir/rule] Error 2
+gmake: *** [Makefile:222: Silverback_VST3] Error 2
+DONE 2

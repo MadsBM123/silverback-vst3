@@ -1,0 +1,56 @@
+name: Build Windows VST3
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, master]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Configure
+        shell: pwsh
+        run: |
+          cmake -S . -B build -A x64 2>&1 | Tee-Object -FilePath configure.log
+          if ($LASTEXITCODE -ne 0) { exit 1 }
+
+      - name: Build VST3
+        shell: pwsh
+        run: |
+          cmake --build build --config Release --target Silverback_VST3 2>&1 | Tee-Object -FilePath build.log
+          if ($LASTEXITCODE -ne 0) { exit 1 }
+
+      - name: Zip plugin
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force dist | Out-Null
+          Compress-Archive -Path build/Silverback_artefacts/Release/VST3/Silverback.vst3 -DestinationPath dist/Silverback-VST3-win64.zip -Force
+
+      - name: Upload plugin artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Silverback-VST3-Windows
+          path: dist/Silverback-VST3-win64.zip
+
+      # Publish the result (or the logs, if the build failed) to a separate branch for easy download.
+      - name: Publish result to windows-build branch
+        if: always()
+        shell: bash
+        run: |
+          mkdir -p ../publish
+          cp -f dist/Silverback-VST3-win64.zip ../publish/ 2>/dev/null || true
+          cp -f configure.log build.log ../publish/ 2>/dev/null || true
+          echo "build job status: ${{ job.status }}" > ../publish/STATUS.txt
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git checkout --orphan windows-build
+          git rm -rf . -q
+          cp -f ../publish/* .
+          git add -A
+          git commit -q -m "Windows build result (${{ job.status }})"
+          git push -f origin windows-build
